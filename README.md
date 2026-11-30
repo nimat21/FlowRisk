@@ -2,7 +2,7 @@
 
 **FlowRisk: Flow-Based Representation Learning for Health Risk Prediction under Non-Random Missingness**
 
-Anonymous submission - WSDM 2027.
+WSDM 2027.
 
 ---
 
